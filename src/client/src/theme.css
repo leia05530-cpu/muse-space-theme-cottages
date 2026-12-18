@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+}
+:root {
+  color-scheme: light;
+  --bg: #f3ead8; --surface: #fffaf0; --text: #3a2e22; --dim: #8a7a66;
+  --border: #e3d5bc; --accent: #4a7c59; --on-accent: #ffffff; --radius: 16px;
+}
+body { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.serif { font-family: "Noto Serif SC", "Songti SC", Georgia, serif; }
+@keyframes flicker { 0%,100%{transform:scaleY(1) rotate(-2deg)} 50%{transform:scaleY(1.18) rotate(2deg)} }
+.flame { transform-origin: bottom center; animation: flicker .5s ease-in-out infinite; }
+@keyframes fall { from{transform:translateY(-10%)} to{transform:translateY(1100%)} }
+@keyframes drift { from{transform:translateX(-6%)} to{transform:translateX(6%)} }
+@keyframes bob { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+.bob { animation: bob 2.4s ease-in-out infinite; }
+@keyframes popIn { from{transform:scale(.6);opacity:0} to{transform:scale(1);opacity:1} }
+.pop { animation: popIn .35s cubic-bezier(.2,1.6,.4,1) both; }
+@keyframes shakeMachine { 0%,100%{transform:rotate(0)} 25%{transform:rotate(-2deg)} 75%{transform:rotate(2deg)} }
+.shaking { animation: shakeMachine .18s ease-in-out 6; }
+@keyframes capsuleDrop { 0%{transform:translateY(-30px) scale(.6);opacity:0} 60%{transform:translateY(8px) scale(1.05);opacity:1} 100%{transform:translateY(0) scale(1)} }
+.capsule-drop { animation: capsuleDrop .6s ease both; }
+@keyframes twinkle { 0%,100%{opacity:.25} 50%{opacity:1} }
+.knob-turn { transition: transform .45s cubic-bezier(.3,1.4,.4,1); }
+@media (prefers-reduced-motion: reduce) {
+  .flame,.bob,.pop,.shaking,.capsule-drop{animation:none}
+}
+button, [role="button"], select, summary, input:not([type="checkbox"],[type="radio"]) { min-height: 2.25rem; }

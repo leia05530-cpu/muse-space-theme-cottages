@@ -1,0 +1,8 @@
+{
+  "description": "主题小屋空间：霍比特小屋时段窗景、天气季节背景音乐、旋钮仪表菜单、手游扭蛋。",
+  "entry": "client/dist/index.html",
+  "name": "主题小屋合集",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "theme-cottages"
+}

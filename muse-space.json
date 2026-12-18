@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "主题小屋合集",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "主题小屋",
+    "箱庭",
+    "扭蛋"
+  ],
+  "summary": "四种主题小屋一键切换：窗景、天气、旋钮与扭蛋",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
